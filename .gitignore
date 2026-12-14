@@ -1,0 +1,45 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Downloaded financial data
+data/
+stock_prices.csv
+demo_prices.csv
+
+# Alert history and monitoring
+alert_history.json
+monitor_state.json
+*.log
+
+# Backups and archives
+*.zip
+*backup*/
+*.bak
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

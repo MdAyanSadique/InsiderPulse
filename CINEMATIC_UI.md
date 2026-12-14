@@ -1,0 +1,5 @@
+# InsiderPulse — cinematic UI upgrade
+
+This is a frontend-only patch for the previously installed Dashboard Upgrade. Back up `app/static` first. Merge the supplied `app` folder into the existing project and replace only the matching files. Do not delete the existing dashboard.js or premium.js. Restart the server if needed and hard-refresh localhost:8000. The home page is the cinematic experience; `/static/terminal.html` is the full working dashboard. The monitor can continue running.
+
+The reference's fixed stage, eased scroll timeline, chapter counter, rail, lavender/navy palette, and scene transitions are adapted to financial intelligence. All artwork is procedural Canvas, explicitly illustrative, not live data. No alpine imagery, video downloads, worker decoders, remote fonts, or external JS libraries are included. Georgia/system fallbacks are used for offline operation. All original terminal controls and API calls remain intact. The original HTML is moved to terminal.html and visually restyled. No database or backend modifications.
